@@ -1,0 +1,7 @@
+# One Bold Line: Crypto and AI Predictions for 2027
+
+[![make.fun · u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/rizqi007/makefun-bold-line-crypto-ai-2027/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/rizqi007/makefun-bold-line-crypto-ai-2027/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+
+A small, self-contained Python program that writes one bold prediction line for crypto and AI in 2027 to a text file: a single sharp, specific, checkable call about how crypto and AI compound over 2027. Running it produces the [competition entry](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e) in `/output/entry.txt`, ready to be judged head-to-head on how bold and specific the prediction is. The program uses only the Python standard library, performs no network access, and reads no other files.
